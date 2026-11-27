@@ -28,8 +28,9 @@ Press and hold `"Look left"`+`"Look right"`+`"Handbrake"`(Q+E+Space) to decouple
 ## 7. f_gas / f_brake
 [Source](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Rotating-with-pedals)
 
-## 8. Popup headlights: f_popl / f_popr
+## 8. f_popl / f_popr
 [Source](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-%22Pop-up%22-headlights)
+Popup headlights
 
 ## 9. _cl= colors
 [Source](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics#_clidididid)
