@@ -38,11 +38,11 @@ Popup headlights
 ## 10. _pj= paintjobs
 [Source](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics#_pjid)
 
-## 11. Digit TXD paintjobs
-[Source](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Paintjobs-on-digit-terminated-vehicles#how-to-fix)
-
-## 12.  _se= engine sound
+## 11.  _se= engine sound
 [Source](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics#_seidid)
+
+## 12. Digit TXD paintjobs
+[Source](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Paintjobs-on-digit-terminated-vehicles#how-to-fix)
 
 # VehFuncs Evolution
 Unfortunately JuniorDjjr stopped developing new features many years ago. Some of the features I suggested many years ago, now I finally made them by myself.
