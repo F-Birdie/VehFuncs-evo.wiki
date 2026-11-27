@@ -86,6 +86,7 @@ UV scrolling for animated belts and chains. Unlike earlier attempts at this, it 
 Name the frame:
 
 `f_belt` — constant speed
+
 `f_chain` — speed increases with gas pedal
 
 Optional multiplier:
